@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="IMC_MVVM_JFMR.Views.combustiblePage"
+             Title="Combustible Page">
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="16">
+            <Label Text="Calcular gasto de combustible"/>
+            <Entry Placeholder="Kilómetros recorridos" 
+               Keyboard="Numeric" 
+               Text="{Binding KilometrosTexto}" />
+
+            <Entry Placeholder="Litros consumidos" 
+               Keyboard="Numeric" 
+               Text="{Binding LitrosTexto}" />
+
+            <Button Text="Calcular rendimiento" 
+                Command="{Binding CalcularCommand}" />
+
+            <Label Text="{Binding MensajeError}" 
+               FontAttributes="Bold" />
+
+            <Label Text="{Binding RendimientoResultado}" 
+               FontSize="20" 
+               FontAttributes="Bold" />
+
+            <Label Text="{Binding NivelResultado}" 
+               FontSize="20" />
+
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
